@@ -12,7 +12,7 @@ export function Footer() {
           <div>
             <p className="wordmark text-xl text-champagne md:text-2xl">{siteConfig.name}</p>
             <p className="mt-8 max-w-xl text-3xl font-medium leading-tight text-[#f7f7f5]/86 md:text-4xl">
-              Helping international healthtech companies transform healthcare across Africa, starting with Nigeria.
+              Helping international digital health companies transform healthcare across Africa, starting with Nigeria.
             </p>
             <Button asChild variant="secondary" className="mt-8 border-[#f7f7f5]/24 bg-[#f7f7f5] !text-emerald">
               <a href={mailtoUrl()}>
@@ -52,7 +52,7 @@ export function Footer() {
         </div>
         <div className="mt-16 flex flex-col justify-between gap-4 border-t border-[#f7f7f5]/12 pt-8 text-sm text-[#f7f7f5]/52 md:flex-row">
           <p>© {new Date().getFullYear()} REVAYAH. All rights reserved.</p>
-          <p>Healthtech market access across Africa, starting with Nigeria.</p>
+          <p>Digital health market access across Africa, starting with Nigeria.</p>
         </div>
       </div>
     </footer>
