@@ -18,9 +18,9 @@ import {
 
 export const siteConfig = {
   name: "REVAYAH",
-  title: "REVAYAH | Digital Health Market Access and Commercial Partnerships in Africa",
+  title: "REVAYAH | Healthtech Market Access and Commercial Partnerships in Africa",
   description:
-    "REVAYAH helps international digital health companies understand, enter, and grow across African healthcare markets, starting with Nigeria.",
+    "REVAYAH helps international healthtech companies understand, enter, and grow across African healthcare markets, starting with Nigeria.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://revayah-africa.vercel.app",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "chimaobionyeike@gmail.com",
   linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/company/revayah/",
@@ -89,7 +89,7 @@ export const services: Service[] = [
   {
     title: "Introductions and Outreach",
     description:
-      "Structured outreach in Jos and Plateau State, with introductions and conversations involving buyers and partners who fit your product.",
+      "Structured outreach with buyers and partners who fit your product and market-entry objectives.",
     icon: HeartPulse
   },
   {
@@ -101,7 +101,7 @@ export const services: Service[] = [
   {
     title: "Multi-City and African Expansion",
     description:
-      "A measured path from what works in Jos to other Nigerian cities and, over time, to wider African markets.",
+      "A measured path from Nigeria into other African markets as your commercial presence develops.",
     icon: LineChart
   }
 ];
@@ -217,7 +217,7 @@ export const insightCategories = [
   "Medical Devices",
   "Healthcare Investment",
   "Healthcare Market Access",
-  "Digital Health",
+  "Healthtech",
   "Healthcare Policy",
   "Africa"
 ] as const;
