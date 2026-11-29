@@ -5,7 +5,6 @@ import { PositioningSection } from "@/components/sections/positioning-section";
 import { ServiceGrid } from "@/components/sections/service-grid";
 import { IndustriesSection } from "@/components/sections/industries-section";
 import { NigeriaSection } from "@/components/sections/nigeria-section";
-import { WhyRevayah } from "@/components/sections/why-revayah";
 import { CtaSection } from "@/components/sections/cta-section";
 import { InsightCard } from "@/components/cards/insight-card";
 import { SectionHeading } from "@/components/common/section-heading";
@@ -21,7 +20,6 @@ export default function HomePage() {
       <ServiceGrid preview />
       <IndustriesSection />
       <NigeriaSection />
-      <WhyRevayah />
       <section className="container py-24 md:py-32">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
