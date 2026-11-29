@@ -28,8 +28,8 @@ export default function HomePage() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Why this matters"
-            title="Africa's healthcare future will be built by digital health companies with the courage to enter it."
-            description="REVAYAH exists to help international digital health companies transform healthcare across Africa, beginning with the Nigerian market."
+            title="Africa's healthcare future will be shaped by healthtech companies with the courage to enter it."
+            description="REVAYAH exists to help international healthtech companies transform healthcare across Africa, beginning with Nigeria."
           />
           <Link href="/insights" className="inline-flex items-center gap-2 font-semibold text-emerald">
             View all insights
