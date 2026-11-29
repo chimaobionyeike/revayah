@@ -27,9 +27,9 @@ export default function HomePage() {
       <section className="container py-24 md:py-32">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
-            eyebrow="Insights"
-            title="Perspective on digital health market access in Nigeria."
-            description="Executive briefings for companies evaluating commercial growth, partnerships, and digital health opportunity across Nigeria and Africa."
+            eyebrow="Why this matters"
+            title="Africa's healthcare future will be built by digital health companies with the courage to enter it."
+            description="REVAYAH exists to help international digital health companies transform healthcare across Africa, beginning with the Nigerian market."
           />
           <Link href="/insights" className="inline-flex items-center gap-2 font-semibold text-emerald">
             View all insights

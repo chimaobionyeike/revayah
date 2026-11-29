@@ -138,6 +138,19 @@ img {
   box-shadow: 0 24px 80px rgba(13, 59, 46, 0.06);
 }
 
+.intro-reveal {
+  animation: intro-reveal-out 1.15s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+@keyframes intro-reveal-out {
+  0%, 58% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; pointer-events: none; transform: translateY(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-reveal { animation: none; opacity: 0; pointer-events: none; }
+}
+
 .text-balance {
   text-wrap: balance;
 }
