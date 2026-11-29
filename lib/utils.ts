@@ -11,7 +11,7 @@ export function absoluteUrl(path = "") {
 }
 
 export function mailtoUrl(subject = "Partnership enquiry for REVAYAH", body = "") {
-  const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "partnerships@revayah.com";
+  const email = "chimaobionyeike@gmail.com";
   const params = new URLSearchParams({ subject, body });
   return `mailto:${email}?${params.toString()}`;
 }
