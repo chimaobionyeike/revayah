@@ -1,0 +1,123 @@
+You are editing the existing REVAYAH website in this repository. Inspect the repo first (file structure, the current Industries section, the current About/Why and Services sections), then make the edits below directly in the existing files. Keep the current design, colors, fonts, layout system, navigation and animations. Do not add libraries. Do not redesign anything outside these two tasks.
+
+======================================================
+CONTEXT
+======================================================
+REVAYAH is a healthcare business development and market-access company. We help international digital health companies enter, navigate and grow in the African healthcare market, starting with Nigeria.
+
+Vision (our WHY): "A time will come when Africa becomes the world's centre for medical tourism."
+Mission: "We help international digital health companies transform healthcare in Africa."
+
+The site speaks to international digital health companies, peer to peer: calm, confident, aspirational, no hype, no jargon. Use "digital health", never "health tech" or "healthtech".
+
+Our current starting point is Jos, Plateau State, Nigeria, focused on poor access to quality care. That is where we BEGIN. It is not the limit of what we exist to solve. The site must now show the full scale of the problems we are here to help solve across Africa, while still being honest that we start in Jos.
+
+======================================================
+TASK 1: ADD A SECTION ON THE PROBLEMS WE EXIST TO SOLVE
+======================================================
+Create a new section titled "The problems we exist to solve" (or a close, natural variant that fits the site's voice). Place it after the WHY / About section and before Services. Add a matching link in the main navigation and the mobile menu only if the nav has room; otherwise leave the nav unchanged.
+
+Open with one short aspirational paragraph tying the problems back to the vision (Africa becomes the world's centre for medical tourism only when these problems are solved), then show the problems as clean cards in a responsive grid (3 columns desktop, 2 tablet, 1 mobile). Each card has: a short title, a 1 to 2 sentence plain description of the problem, and a one-line "How digital health helps" note.
+
+Include ALL of these problems (do not drop any):
+
+1. Poor access to quality care
+   Many people cannot easily reach doctors, specialists, diagnostics or facilities. Distance, too few specialists and weak distribution all play a part.
+   How digital health helps: telemedicine, remote diagnostics, point-of-care devices, last-mile delivery.
+   Mark this card "Where we start: Jos, Plateau State".
+
+2. Weak healthcare infrastructure
+   Many facilities lack enough technology, equipment, systems and operational capacity to deliver good care.
+   How digital health helps: AI diagnostics, medical imaging, medical devices, hospital management software.
+
+3. Not enough skilled health workers
+   There are too few trained clinicians for the number of patients, which limits how many people each facility can serve well.
+   How digital health helps: clinical decision support, remote specialist support, telemedicine, workforce and training technology.
+
+4. Fragmented health data and records
+   Patient information is often on paper or locked in disconnected systems, so continuity of care and planning suffer.
+   How digital health helps: electronic records, interoperability, analytics.
+
+5. Affordability and health financing
+   Many people pay out of pocket, and insurance coverage is limited, which keeps care out of reach.
+   How digital health helps: digital insurance and payment platforms, flexible payment models.
+
+6. Unreliable medicine and supply chains
+   Getting quality medicines, devices and supplies to facilities reliably is difficult, and counterfeit or poor-quality products are a risk.
+   How digital health helps: supply-chain and inventory technology, product verification, e-pharmacy and logistics platforms.
+
+7. Gaps in diagnosis and early detection
+   Limited diagnostic capacity means conditions are found late, when they are harder and costlier to treat.
+   How digital health helps: affordable and portable diagnostics, AI-assisted screening and imaging.
+
+8. Maternal, child and community health
+   Mothers, children and underserved communities often have the least access to consistent care.
+   How digital health helps: remote monitoring, community health tools, mobile health programmes.
+
+9. Chronic disease and long-term care
+   Conditions that need ongoing management are hard to follow up when patients live far from care.
+   How digital health helps: remote patient monitoring, adherence and follow-up tools.
+
+10. Mental health access
+    Mental health services are scarce and stigma is high, so many people go without support.
+    How digital health helps: teletherapy and digital mental health platforms.
+
+11. Health worker migration
+    Many trained health workers leave to practise abroad, which deepens the workforce gap.
+    How digital health helps: tools and systems that make local practice more productive and rewarding. (Position this as a longer-term, vision-level problem.)
+
+12. Health awareness and education
+    Limited information and awareness mean people seek care late or not at all.
+    How digital health helps: digital health education and outreach platforms.
+
+13. Medical tourism readiness
+    Africa has to build the quality, trust and systems that international patients expect before it can become a centre for medical tourism.
+    How digital health helps: quality, record and coordination technology that raises standards. (Position this as the long-term destination: our vision.)
+
+Order: keep the order above. Visually distinguish card 1 as "Where we start" (use the existing accent color subtly, not a new color). You may group cards 11 to 13 under a small label such as "The longer horizon". Keep every card the same height and style.
+
+Close the section with a short line such as: "We begin in Jos, Plateau State, where access to quality care is hardest, and we build outward from there." Add a button linking to the Strategy Session call to action already on the site. Reuse the existing button style, make sure the text is clearly readable (WCAG AA contrast, at least 4.5:1), and do not use a white button with light text.
+
+======================================================
+TASK 2: EDIT THE INDUSTRIES SECTION
+======================================================
+Edit the existing digital health Industries section so it covers ALL the digital health industries we work with, not only the ones tied to our current focus in Jos. Keep the existing card or list style, and add new cards or items in the same style.
+
+Include all of these, each with a one-line description:
+
+- Telemedicine and virtual care: consultations, specialist access and follow-up at a distance.
+- Remote diagnostics: tests and reads done remotely so patients don't have to travel.
+- Point-of-care devices and diagnostics: portable testing that works with limited infrastructure.
+- Remote patient monitoring: tracking chronic and high-risk patients from home.
+- Last-mile healthcare delivery: reaching hard-to-reach people and facilities.
+- AI diagnostics and medical imaging: helping facilities with few specialists interpret scans and tests.
+- Clinical decision support: tools that help clinicians decide better and serve more patients.
+- Medical devices (software-enabled): hardware with a software layer that fills equipment gaps.
+- Hospital management and workflow software: systems that help facilities run better.
+- Electronic health records and health data: records, interoperability and analytics.
+- Digital health insurance and payments: platforms that make care more affordable.
+- E-pharmacy and medical supply chain: getting medicines and supplies to facilities reliably.
+- Maternal, child and community health technology: tools for mothers, children and communities.
+- Digital mental health: teletherapy and mental health platforms.
+- Health education and awareness platforms: informing and engaging patients.
+- Healthcare workforce and training technology: upskilling and supporting clinicians.
+
+Add one short line above the list: "We work with international digital health companies across the full spectrum, and we begin with those that improve access to quality care." Do not label any industry as "not a focus". Do not remove any industry that already exists on the site.
+
+======================================================
+RULES
+======================================================
+- Do NOT invent statistics, percentages, client names, logos, testimonials, partnerships or results. If a number would normally go in a card, leave it out. If you think one is needed, add the placeholder [SOURCE NEEDED] and nothing else.
+- Do NOT show prices, commissions, offer tiers, revenue goals or any internal numbers anywhere.
+- Keep the tone honest: REVAYAH helps companies enter these markets. We do not claim to have solved these problems ourselves.
+- Keep copy short, plain and aspirational. No clichés.
+- Respect the existing animation style (keep transitions smooth and unhurried). Respect prefers-reduced-motion.
+- Make sure the new section and the edited Industries section work on mobile (360px to 430px), tablet and desktop, with no horizontal scroll.
+- Make every link and button keyboard accessible with a visible focus ring.
+
+======================================================
+WHAT TO GIVE ME BACK
+======================================================
+1. Apply the edits directly to the files in the repo.
+2. Then give me a short summary: the list of files changed, what was added in each, and any placeholders ([SOURCE NEEDED]) I need to fill.
+3. Do not commit or push. I will review the changes first.
