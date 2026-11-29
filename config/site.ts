@@ -16,12 +16,12 @@ import {
 
 export const siteConfig = {
   name: "REVAYAH",
-  title: "REVAYAH | Digital Health Market Access and Commercial Partnerships in Nigeria",
+  title: "REVAYAH | Healthtech Market Access and Commercial Partnerships in Africa",
   description:
-    "REVAYAH helps international digital health and healthcare technology companies enter and grow in Nigeria through strategic partnerships, commercial representation, healthcare networks, and qualified market opportunities.",
+    "REVAYAH helps international healthtech companies understand, enter, and grow across African healthcare markets, starting with Nigeria.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://revayah-africa.vercel.app",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "partnerships@revayah.com",
-  linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/company/REPLACE_WITH_REVAYAH_LINKEDIN",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "chimaobionyeike@gmail.com",
+  linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/company/revayah/",
   locale: "en_US",
   ogImage: "/og"
 } as const;
@@ -42,48 +42,72 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Nigeria Expansion Strategy Session",
+    title: "Market Understanding",
     description:
-      "A focused introductory session to assess whether Nigeria is a credible market for your digital health product and what the next move should be.",
+      "Local market surveys, problem and demand validation, and competitor and alternative mapping grounded in the realities of Nigerian healthcare.",
     icon: Globe2
   },
   {
-    title: "Commercial Launch Blueprint",
+    title: "Commercial Viability",
     description:
-      "Our flagship 3-week engagement covering market validation, customer segmentation, geography, buyer intelligence, positioning, and a 90-day action plan.",
+      "Profitability assessment, viable business models, pricing and affordability, entry costs, revenue scenarios, break-even, and cash-flow projections.",
     icon: ScanSearch
   },
   {
-    title: "Commercial Outreach Sprint",
+    title: "Buyers and Decision-Makers",
     description:
-      "A 30-day execution sprint for companies ready to test market response through outreach, qualification, meeting scheduling, feedback, and weekly reporting.",
+      "Purchasing-power identification, hospital decision-making insight, and stakeholder mapping across clinicians, administrators, government, and professional bodies.",
     icon: LineChart
   },
   {
-    title: "REVAYAH Intelligence",
+    title: "Regulation and Compliance",
     description:
-      "A monthly retainer for market monitoring, competitor intelligence, policy signals, procurement insight, partnership opportunities, and strategy calls.",
+      "Review of the regulatory environment, relevant agencies and channels, licences, registrations, data protection, and approvals required before launch.",
     icon: BarChart3
   },
   {
-    title: "Nigeria Market Access Partner",
+    title: "Localisation",
     description:
-      "Long-term partner support for introductions, pilot programme development, partner sourcing, and in-country commercial representation.",
+      "Product and workflow fit, Nigerian messaging and positioning, and practical guidance on language, connectivity, infrastructure, and payments.",
     icon: Handshake
   },
   {
-    title: "Fractional Nigeria Market Lead",
+    title: "Operations and Supply Chain",
     description:
-      "Embedded local market leadership for international digital health companies that need a dedicated commercial presence without building a local team first.",
+      "Supply chain, distribution, import and logistics considerations, plus evaluation of local partnership options.",
     icon: Building2
+  },
+  {
+    title: "Risk and Planning",
+    description:
+      "Contingency planning and a clear, evidence-based go or no-go recommendation for your market entry.",
+    icon: ShieldCheck
+  },
+  {
+    title: "Introductions and Outreach",
+    description:
+      "Structured outreach in Jos and Plateau State, with introductions and conversations involving buyers and partners who fit your product.",
+    icon: HeartPulse
+  },
+  {
+    title: "Strategy and Guidance",
+    description:
+      "Expansion strategy sessions, step-by-step entry roadmaps, launch milestones, and regular progress updates.",
+    icon: Landmark
+  },
+  {
+    title: "Multi-City and African Expansion",
+    description:
+      "A measured path from what works in Jos to other Nigerian cities and, over time, to wider African markets.",
+    icon: LineChart
   }
 ];
 
 export const industries = [
   {
-    title: "Digital Health",
+    title: "Healthtech",
     description:
-      "Commercial partnership routes for virtual care, patient engagement, remote monitoring, analytics, and care coordination platforms.",
+      "Commercial partnership routes for digital health, virtual care, patient engagement, remote monitoring, analytics, and care coordination platforms.",
     icon: CircleDot
   },
   {
@@ -113,7 +137,7 @@ export const industries = [
   {
     title: "Healthcare Investors",
     description:
-      "Market perspective and partnership pathways for investors backing digital health, healthtech, and care delivery models.",
+      "Market perspective and partnership pathways for investors backing healthtech, digital care, and healthcare delivery models.",
     icon: Landmark
   }
 ] as const;
