@@ -22,7 +22,7 @@ export const siteConfig = {
   description:
     "REVAYAH helps international healthtech companies understand, enter, and grow across African healthcare markets, starting with Nigeria.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://revayah-africa.vercel.app",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "chimaobionyeike@gmail.com",
+  email: "chimaobionyeike@gmail.com",
   linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/company/revayah/",
   locale: "en_US",
   ogImage: "/og"
@@ -30,7 +30,6 @@ export const siteConfig = {
 
 export const navigation = [
   { label: "About", href: "/about" },
-  { label: "Why", href: "/#problems" },
   { label: "Services", href: "/services" },
   { label: "Industries", href: "/industries" },
   { label: "Insights", href: "/insights" },
