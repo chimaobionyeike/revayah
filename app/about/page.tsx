@@ -5,9 +5,9 @@ import { SectionHeading } from "@/components/common/section-heading";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "About REVAYAH | Digital Health Commercial Partner in Africa",
+  title: "About REVAYAH | Healthtech Commercial Partner in Africa",
   description:
-    "Learn how REVAYAH supports international digital health companies entering Africa through market understanding, buyer intelligence, commercial strategy, and local representation.",
+    "Learn how REVAYAH supports international healthtech companies entering Africa through market understanding, buyer intelligence, commercial strategy, and local representation.",
   path: "/about"
 });
 
@@ -19,8 +19,8 @@ export default function AboutPage() {
           <div className="col-span-12 lg:col-span-7">
             <SectionHeading
               eyebrow="About Revayah"
-              title="A digital health commercial partner built for trust."
-              description="REVAYAH exists for international digital health companies that need credible, long-term commercial presence in Africa without guessing from a distance."
+              title="A healthtech commercial partner built for trust."
+              description="REVAYAH exists for international healthtech companies that need credible, long-term commercial presence in Africa without guessing from a distance."
             />
           </div>
           <p className="col-span-12 text-lg leading-8 text-muted lg:col-span-4 lg:col-start-9">
@@ -46,10 +46,10 @@ export default function AboutPage() {
           />
           <div className="grid gap-8 text-lg leading-8 text-muted">
             <p>
-              REVAYAH serves as a local commercial partner for digital health companies evaluating Africa, starting with Nigeria. We work across diagnostics, medical technology, software, devices, and healthcare platforms that need strategy grounded in local commercial reality.
+              REVAYAH serves as a local commercial partner for healthtech companies evaluating Africa, starting with Nigeria. We work across diagnostics, medical technology, software, devices, and healthcare platforms that need strategy grounded in local commercial reality.
             </p>
             <p>
-              Our mission is to help international digital health companies transform healthcare in Africa. Our vision is a future where Africa becomes the world&apos;s centre for medical tourism.
+              Our mission is to help international healthtech companies transform healthcare in Africa. Our vision is a future where Africa becomes the world&apos;s centre for medical tourism.
             </p>
             <p>
               We do not manufacture, import, hold inventory, or operate as a product distributor. We help partners validate the market, understand buyers, and build the conditions for durable market growth.
