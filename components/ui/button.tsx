@@ -10,7 +10,7 @@ const buttonVariants = cva(
       variant: {
         primary: "bg-emerald text-white shadow-[0_10px_30px_rgba(13,59,46,0.12)] hover:bg-emerald-dark hover:scale-[1.02]",
         secondary:
-          "border border-emerald/30 bg-white text-emerald hover:border-emerald hover:bg-white hover:scale-[1.02]",
+          "border border-emerald/30 bg-[#f7f7f5] !text-emerald hover:border-emerald hover:bg-white hover:scale-[1.02]",
         ghost: "text-emerald hover:bg-emerald/5"
       },
       size: {
