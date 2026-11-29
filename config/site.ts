@@ -21,6 +21,7 @@ export const siteConfig = {
     "REVAYAH helps international digital health and healthcare technology companies enter and grow in Nigeria through strategic partnerships, commercial representation, healthcare networks, and qualified market opportunities.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://revayah-africa.vercel.app",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "partnerships@revayah.com",
+  linkedinUrl: process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "https://www.linkedin.com/company/REPLACE_WITH_REVAYAH_LINKEDIN",
   locale: "en_US",
   ogImage: "/og"
 } as const;
