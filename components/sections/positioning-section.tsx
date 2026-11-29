@@ -9,8 +9,8 @@ export function PositioningSection() {
         <div className="col-span-12 lg:col-span-5">
           <SectionHeading
             eyebrow="Who we are"
-            title="A local commercial partner for serious digital health expansion."
-            description="REVAYAH helps international digital health companies understand African healthcare buying realities, validate demand, build credible relationships, and pursue qualified commercial opportunities."
+            title="A local commercial partner for serious healthtech expansion."
+            description="REVAYAH helps international healthtech companies understand African healthcare buying realities, validate demand, build credible relationships, and pursue qualified commercial opportunities."
           />
         </div>
         <div className="col-span-12 lg:col-span-6 lg:col-start-7">
