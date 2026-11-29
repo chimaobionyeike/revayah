@@ -22,7 +22,7 @@ export default function ContactPage() {
           <SectionHeading
             eyebrow="Contact"
             title="Partner with Revayah."
-            description="For international healthcare companies evaluating Nigeria, share your context and we will respond with discretion and focus."
+            description="For international healthtech companies evaluating Nigeria or wider African expansion, share your context and we will respond with discretion and focus."
           />
           <div className="mt-10 rounded-[18px] border border-champagne/20 bg-chocolate p-7 text-[#f7f7f5] shadow-[0_24px_80px_rgba(33,26,23,0.14)]">
             <p className="text-sm font-semibold text-champagne">Primary contact</p>
