@@ -6,9 +6,9 @@ import { SectionHeading } from "@/components/common/section-heading";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Services | Digital Health Market Access and Commercial Representation",
+  title: "Services | Healthtech Market Access and Commercial Partnerships",
   description:
-    "Explore REVAYAH services including Nigeria expansion strategy sessions, commercial launch blueprints, outreach sprints, intelligence retainers, and digital health market representation.",
+    "Explore REVAYAH services for market understanding, commercial viability, buyers, regulation, localisation, outreach, strategy, and African expansion.",
   path: "/services"
 });
 
@@ -18,8 +18,8 @@ export default function ServicesPage() {
       <section className="container py-24 md:py-32">
         <SectionHeading
           eyebrow="Services"
-          title="A practical route into the Nigerian digital health market."
-          description="Our services help AI diagnostics, clinical decision support, remote monitoring, digital diagnostics, telehealth, and health software companies validate Nigeria, understand buyers, and build qualified commercial momentum."
+          title="A practical route into African healthcare markets."
+          description="Our services help international healthtech companies understand Nigeria, starting with Jos and Plateau State, then build a measured path into other Nigerian cities and wider African markets."
         />
       </section>
       <ServiceGrid />
