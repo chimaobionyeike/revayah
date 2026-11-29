@@ -19,7 +19,7 @@ export function NigeriaSection() {
         <div>
           <SectionHeading
             eyebrow="Why Nigeria"
-            title="A major healthtech market where relationships matter."
+            title="A major digital health market where relationships matter."
             description="Nigeria is one of Africa's largest healthcare markets. Entering well requires local judgment, institutional trust, and a clear understanding of how healthcare decisions are made in places such as Jos and Plateau State."
           />
           <div className="mt-10 grid gap-5 sm:grid-cols-2">

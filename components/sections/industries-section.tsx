@@ -7,8 +7,8 @@ export function IndustriesSection() {
     <MotionSection className="container py-24 md:py-32">
       <SectionHeading
         eyebrow="Industries"
-        title="Built for healthtech companies with complex commercial paths."
-        description="REVAYAH works across healthcare technology segments where trust, clinical relevance, implementation readiness, and stakeholder access shape commercial outcomes."
+        title="The full spectrum of digital health."
+        description="We work with international digital health companies across the full spectrum, and we begin with those that improve access to quality care."
       />
       <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {industries.map((industry) => {

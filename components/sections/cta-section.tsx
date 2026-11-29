@@ -12,11 +12,11 @@ export function CtaSection() {
             Partner with Revayah
           </p>
           <h2 className="serif-heading text-balance text-[clamp(2.8rem,7vw,6.8rem)] text-[#f7f7f5]">
-            Build your African healthtech presence with the right local partner.
+            Build your African digital health presence with the right local partner.
           </h2>
           <div className="luxury-rule mx-auto mt-8 max-w-2xl" />
           <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-[#e7dfd4]/78">
-            For healthtech companies evaluating Nigeria and Africa, REVAYAH provides the market understanding, buyer intelligence, and commercial partnership structure required to enter with confidence.
+            For digital health companies evaluating Nigeria and Africa, REVAYAH provides the market understanding, buyer intelligence, and commercial partnership structure required to enter with confidence.
           </p>
           <Button asChild variant="secondary" size="lg" className="mt-10 border-white/30 bg-white !text-emerald">
             <a href={mailtoUrl()}>

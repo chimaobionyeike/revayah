@@ -11,8 +11,8 @@ export function ServiceGrid({ preview = false }: { preview?: boolean }) {
       <div className="container">
         <SectionHeading
           eyebrow="What we do"
-          title="Services for healthtech companies entering Africa."
-          description="From market understanding and commercial viability to regulation, localisation, outreach, and expansion, REVAYAH helps healthtech companies move with confidence instead of guesswork."
+          title="Services for digital health companies entering Africa."
+          description="From market understanding and commercial viability to regulation, localisation, outreach, and expansion, REVAYAH helps digital health companies move with confidence instead of guesswork."
         />
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {items.map((service) => (
