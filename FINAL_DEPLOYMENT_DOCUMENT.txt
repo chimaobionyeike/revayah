@@ -1,0 +1,24 @@
+REVAYAH FINAL RE-UPLOAD DOCUMENT
+
+This package includes the full prompt implementation and the email correction.
+
+EMAIL
+Partner with Revayah buttons and contact form send privately to: chimaobionyeike@gmail.com
+The email is not printed in the footer or contact panel.
+
+LINKEDIN
+https://www.linkedin.com/company/revayah/
+
+REMOVED PHRASE
+The phrase “Services for healthtech companies entering Africa” has been removed. The section heading is now “Our services.”
+
+UPLOAD INSTRUCTIONS
+1. Open the GitHub repository.
+2. Upload the files from this package to the exact matching folders.
+3. Replace existing files when GitHub asks.
+4. Commit all changes to the main branch in one commit.
+5. Open Vercel and wait for the deployment to finish.
+6. Test the live site in a private/incognito browser window.
+
+IMPORTANT
+Upload all files in this package, not only config/site.ts.
