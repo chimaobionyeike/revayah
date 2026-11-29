@@ -7,12 +7,12 @@ export function ServiceGrid({ preview = false }: { preview?: boolean }) {
   const items = preview ? services.slice(0, 6) : services;
 
   return (
-    <MotionSection className="bg-white py-24 md:py-32">
+    <MotionSection className="bg-[#fbfaf7] py-24 md:py-32">
       <div className="container">
         <SectionHeading
           eyebrow="What we do"
-          title="Commercial work designed for long-term market presence."
-          description="We help leadership teams move from interest in Nigeria to serious relationships, qualified opportunities, and repeatable growth."
+          title="Services for healthtech companies entering Africa."
+          description="From market understanding and commercial viability to regulation, localisation, outreach, and expansion, REVAYAH helps healthtech companies move with confidence instead of guesswork."
         />
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {items.map((service) => (
