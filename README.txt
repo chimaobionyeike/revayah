@@ -1,6 +1,14 @@
-REVAYAH private email update
+REVAYAH FINAL EMAIL AND WHY FIX
 
-Upload these three files to the same paths in GitHub.
+Replace these three files only:
+1. config/site.ts
+2. app/page.tsx
+3. components/common/motion-section.tsx
 
-The email remains the private mailto recipient behind Partner with Revayah buttons and contact form, but is no longer printed on the website.
+Fixes:
+- Partner with Revayah now sends to chimaobionyeike@gmail.com even if Vercel still has the old NEXT_PUBLIC_CONTACT_EMAIL variable.
+- Removes the Why navigation item.
+- Removes the Why Revayah block from the homepage.
+- Includes the MotionSection build fix.
 
+Commit all three files together to main.
